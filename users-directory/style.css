@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Karla", Arial, sans-serif;
+    background-color: #1f4d43;
+    color: #1c2a27;
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-family: "Young Serif", Georgia, serif;
+    font-weight: normal;
+    font-size: clamp(36px, 7vw, 60px);
+    color: #fdfcf7;
+    margin: 0 0 24px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+}
+
+#search,
+#reloadBtn {
+    font-family: inherit;
+    font-size: 17px;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 18px;
+}
+
+#search {
+    flex: 1;
+    min-width: 0;
+    background-color: #fdfcf7;
+}
+
+#reloadBtn {
+    background-color: #f2c14e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reloadBtn:hover {
+    background-color: #ffd36b;
+}
+
+#reloadBtn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#search:focus-visible,
+#reloadBtn:focus-visible {
+    outline: 3px solid #f29e8e;
+    outline-offset: 2px;
+}
+
+#total,
+#message {
+    color: #d5e5dd;
+}
+
+#message.error {
+    color: #ffc2b5;
+}
+
+#usersContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 46px 22px;
+    margin-top: 48px;
+}
+
+.card {
+    position: relative;
+    background-color: #fdfcf7;
+    border-radius: 0 6px 6px 6px;
+    padding: 18px 20px 12px;
+    overflow-wrap: anywhere;
+}
+
+.tab {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    padding: 4px 20px;
+    font-family: "Young Serif", Georgia, serif;
+    font-size: 20px;
+    background-color: #f2c14e;
+    border-radius: 8px 8px 0 0;
+}
+
+.card:nth-child(3n + 2) .tab {
+    background-color: #f29e8e;
+}
+
+.card:nth-child(3n) .tab {
+    background-color: #a9d3e8;
+}
+
+.card h2 {
+    font-family: "Young Serif", Georgia, serif;
+    font-weight: normal;
+    font-size: 21px;
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d9695c;
+}
+
+.card p {
+    margin: 0;
+    padding: 8px 0;
+    border-bottom: 1px solid #cfdde3;
+}
+
+.card p:last-child {
+    border-bottom: none;
+}
